@@ -1,0 +1,6 @@
+[webservers]
+web01 ansible_host=10.0.2.10
+web02 ansible_host=10.0.2.11
+
+[dbservers]
+db01 ansible_host=10.0.3.10
