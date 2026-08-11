@@ -1,0 +1,4 @@
+app_name: My DevOps Application
+environment: development
+app_port: 8080
+server_owner: DevOps Team
